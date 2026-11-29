@@ -1,96 +1,689 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KARAN ESPORTS</title>
+<meta name="theme-color" content="#08080d">
+
+<title>KARAN ESPORTS | Official APK Download</title>
+
+<meta name="description" content="Download KARAN ESPORTS official Android app. Join Solo, Duo and Squad gaming tournaments. ZERO TO HERO.">
+
 <style>
-*{box-sizing:border-box}
+:root{
+ --gold:#ffc83d;
+ --red:#ff3045;
+ --bg:#08080d;
+ --panel:#15151e;
+ --muted:#b9b9c5;
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
 body{
- margin:0;background:#090909;color:white;
- font-family:Arial,sans-serif;
+ background:var(--bg);
+ color:white;
+ font-family:Arial,Helvetica,sans-serif;
+ overflow-x:hidden;
 }
+
+a{text-decoration:none;color:inherit}
+
 header{
- padding:20px;background:#111;
- display:flex;justify-content:space-between;
- align-items:center;border-bottom:1px solid #333;
+ position:sticky;
+ top:0;
+ z-index:100;
+ background:rgba(10,10,16,.95);
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #55401f;
+ padding:12px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
 }
-.logo{font-size:22px;color:#ff2929;font-weight:bold}
+
+.brand{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ color:var(--gold);
+ font-weight:900;
+ font-size:19px;
+}
+
+.brand img{
+ width:46px;
+ height:46px;
+ border-radius:50%;
+ border:2px solid var(--gold);
+ object-fit:cover;
+}
+
+nav{
+ display:flex;
+ gap:22px;
+ align-items:center;
+ font-size:14px;
+}
+
+nav a:hover{color:var(--gold)}
+
+.nav-btn{
+ background:var(--red);
+ padding:12px 18px;
+ border-radius:8px;
+ font-weight:bold;
+}
+
 .hero{
- padding:65px 20px;text-align:center;
- background:linear-gradient(145deg,#350000,#111,#080808);
+ min-height:700px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:70px 18px;
+ background:
+ radial-gradient(ellipse at 50% 30%,#50210f 0%,#29101c 38%,#08080d 78%);
 }
-.hero h1{font-size:42px;color:#ff3030}
-.hero h2{letter-spacing:4px}
-.hero p{color:#ddd;line-height:1.7}
+
+.hero-content{max-width:850px}
+
+.hero-logo{
+ width:220px;
+ height:220px;
+ object-fit:cover;
+ border-radius:28px;
+ border:3px solid var(--gold);
+ box-shadow:0 0 45px #ffbd3660;
+ margin-bottom:30px;
+}
+
+.tag{
+ color:var(--gold);
+ letter-spacing:5px;
+ font-size:12px;
+ font-weight:bold;
+}
+
+h1{
+ font-size:clamp(38px,8vw,75px);
+ margin:22px 0;
+ font-weight:1000;
+}
+
+h1 span{color:var(--gold)}
+
+.hero h2{
+ color:var(--red);
+ font-size:26px;
+ letter-spacing:8px;
+}
+
+.hero p{
+ margin-top:22px;
+ color:#d0ccd2;
+ line-height:1.9;
+}
+
+.buttons{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin-top:32px;
+}
+
 .btn{
- display:inline-block;background:#ed2424;
- padding:17px 30px;color:white;
- text-decoration:none;border-radius:8px;
- font-weight:bold;margin:15px 5px;
+ display:inline-block;
+ padding:17px 27px;
+ border-radius:10px;
+ background:linear-gradient(120deg,#ff3045,#bd1028);
+ font-weight:900;
+ transition:.3s;
 }
-section{padding:30px 18px;text-align:center}
+
+.btn:hover{
+ transform:translateY(-5px);
+ box-shadow:0 8px 25px #ff304566;
+}
+
+.gold-btn{
+ background:linear-gradient(120deg,#ffe17b,#c48b1d);
+ color:#17100a;
+}
+
+.info{
+ margin-top:22px;
+ color:#aaa;
+ font-size:12px;
+ letter-spacing:1px;
+}
+
+section{padding:75px 7%}
+
+.heading{
+ text-align:center;
+ margin-bottom:40px;
+}
+
+.heading h2{font-size:30px}
+
+.heading h2 span{color:var(--gold)}
+
+.heading p{
+ margin-top:12px;
+ color:var(--muted);
+ line-height:1.8;
+ font-size:14px;
+}
+
+.about{
+ max-width:900px;
+ margin:auto;
+ padding:35px;
+ border:1px solid #55401f;
+ background:var(--panel);
+ border-radius:16px;
+ text-align:center;
+}
+
+.about p{
+ color:#ccc;
+ line-height:2;
+}
+
+.cards{
+ max-width:1100px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+
 .card{
- background:#171717;padding:22px;
- border:1px solid #393939;border-radius:12px;
- margin:12px 0;
+ background:linear-gradient(145deg,#251c20,#111118);
+ border:1px solid #514027;
+ border-radius:16px;
+ padding:32px 20px;
+ text-align:center;
+ transition:.3s;
 }
-h2{color:#ff3838}
+
+.card:hover{
+ transform:translateY(-7px);
+ border-color:var(--gold);
+}
+
+.icon{
+ font-size:45px;
+ margin-bottom:18px;
+}
+
+.card h3{
+ color:var(--gold);
+ margin-bottom:13px;
+}
+
+.card p{
+ color:#aaa;
+ font-size:14px;
+ line-height:1.8;
+}
+
+.download{
+ text-align:center;
+ background:linear-gradient(140deg,#401b12,#21101b,#08080d);
+ border-top:1px solid #71501e;
+ border-bottom:1px solid #71501e;
+}
+
+.app-logo{
+ width:145px;
+ height:145px;
+ object-fit:cover;
+ border-radius:23px;
+ border:2px solid var(--gold);
+ margin-bottom:25px;
+}
+
+.download h2{
+ font-size:34px;
+ color:var(--gold);
+ margin-bottom:15px;
+}
+
+.download p{
+ color:#ccc;
+ line-height:1.9;
+}
+
+.download-box{
+ max-width:480px;
+ margin:35px auto 0;
+ padding:25px;
+ border:1px solid #72521f;
+ border-radius:16px;
+ background:#111018;
+}
+
+.download-box h3{
+ color:white;
+ margin-bottom:12px;
+}
+
+.download-box .btn{
+ width:100%;
+ margin-top:20px;
+ font-size:17px;
+}
+
+.file-info{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ margin-top:20px;
+ color:#aaa;
+ font-size:13px;
+}
+
+.steps{
+ max-width:750px;
+ margin:auto;
+}
+
+.step{
+ display:flex;
+ gap:18px;
+ align-items:center;
+ padding:22px;
+ background:var(--panel);
+ border:1px solid #40342a;
+ border-radius:12px;
+ margin-bottom:14px;
+}
+
+.num{
+ min-width:40px;
+ height:40px;
+ border-radius:50%;
+ background:var(--gold);
+ color:#17100a;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-weight:bold;
+}
+
+.step p{
+ color:#bbb;
+ font-size:14px;
+ line-height:1.8;
+}
+
+.faq{
+ max-width:850px;
+ margin:auto;
+}
+
+details{
+ padding:22px;
+ background:var(--panel);
+ border:1px solid #39302b;
+ border-radius:10px;
+ margin-bottom:13px;
+}
+
+summary{
+ color:var(--gold);
+ cursor:pointer;
+ font-weight:bold;
+}
+
+details p{
+ margin-top:15px;
+ color:#bbb;
+ line-height:1.8;
+ font-size:14px;
+}
+
+.support{
+ text-align:center;
+ background:#111019;
+ border-top:1px solid #44351f;
+}
+
+.support h2{
+ color:var(--gold);
+ margin-bottom:15px;
+}
+
+.support p{
+ color:#bbb;
+ line-height:1.9;
+}
+
 footer{
- padding:30px;text-align:center;
- background:#111;color:#aaa;
+ padding:40px 15px;
+ text-align:center;
+ background:#09090e;
+ border-top:1px solid #4c3b22;
+}
+
+footer img{
+ width:75px;
+ height:75px;
+ object-fit:cover;
+ border-radius:50%;
+ margin-bottom:13px;
+}
+
+footer h2{color:var(--gold)}
+
+footer p{
+ color:#999;
+ font-size:13px;
+ line-height:2;
+}
+
+footer a{color:var(--gold)}
+
+.whatsapp{
+ position:fixed;
+ right:17px;
+ bottom:20px;
+ z-index:200;
+ background:#19bd65;
+ padding:15px 19px;
+ border-radius:40px;
+ font-weight:bold;
+ box-shadow:0 4px 20px #0009;
+}
+
+@media(max-width:700px){
+ header{padding:10px 4%}
+ .brand{font-size:14px}
+ .brand img{width:40px;height:40px}
+ nav{gap:8px}
+ nav a:not(.nav-btn){display:none}
+ .hero{min-height:620px}
+ .hero-logo{width:185px;height:185px}
+ .hero h2{font-size:19px;letter-spacing:5px}
+ section{padding:55px 5%}
+ .cards{grid-template-columns:1fr}
+ .heading h2{font-size:25px}
+ .download h2{font-size:26px}
+ .download-box{padding:20px}
+ .file-info{font-size:11px}
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">KARAN ESPORTS</div>
-<div>☰</div>
+ <div class="brand">
+  <img src="1000083885-removebg-preview.png"
+       alt="KARAN ESPORTS">
+  KARAN ESPORTS
+ </div>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#tournaments">Tournaments</a>
+  <a href="#download" class="nav-btn">Download</a>
+ </nav>
 </header>
 
-<div class="hero">
-<h1>KARAN ESPORTS</h1>
-<h2>ZERO TO HERO</h2>
-<p>WELCOME TO THE OFFICIAL GAMING COMMUNITY</p>
-<p>Download our official Android application</p>
+<main>
 
-<a class="btn" href="PASTE_YOUR_APK_LINK_HERE">
-DOWNLOAD APK ↓
-</a>
-<p>Android Application | Latest Version</p>
+<!-- HERO -->
+<div class="hero" id="home">
+ <div class="hero-content">
+
+  <img class="hero-logo"
+       src="1000083885-removebg-preview.png"
+       alt="Official KARAN ESPORTS Logo">
+
+  <div class="tag">OFFICIAL GAMING PLATFORM</div>
+
+  <h1>KARAN <span>ESPORTS</span></h1>
+
+  <h2>ZERO TO HERO</h2>
+
+  <p>
+   ENTER THE BATTLE.<br>
+   SHOW YOUR SKILLS.<br>
+   BECOME A CHAMPION.
+  </p>
+
+  <div class="buttons">
+   <a href="#download" class="btn gold-btn">
+    ⬇ DOWNLOAD APK
+   </a>
+
+   <a href="#tournaments" class="btn">
+    EXPLORE TOURNAMENTS
+   </a>
+  </div>
+
+  <div class="info">
+   OFFICIAL ANDROID APPLICATION
+  </div>
+
+ </div>
 </div>
 
-<section>
-<h2>OUR TOURNAMENTS</h2>
-<div class="card">
-<h3>SOLO TOURNAMENT</h3>
-<p>Play Solo and compete for victory.</p>
-</div>
-<div class="card">
-<h3>DUO TOURNAMENT</h3>
-<p>Play with your partner.</p>
-</div>
-<div class="card">
-<h3>SQUAD TOURNAMENT</h3>
-<p>Play with your team.</p>
-</div>
+<!-- ABOUT -->
+<section id="about">
+ <div class="heading">
+  <h2>ABOUT <span>KARAN ESPORTS</span></h2>
+  <p>Your gaming journey starts here.</p>
+ </div>
+
+ <div class="about">
+  <p>
+   Welcome to KARAN ESPORTS!
+   Discover exciting gaming tournaments,
+   explore Solo, Duo and Squad matches,
+   register through our Android application
+   and compete with other players.
+   Start your journey from ZERO TO HERO.
+  </p>
+ </div>
 </section>
 
-<section>
-<h2>WHY KARAN ESPORTS?</h2>
-<div class="card">
-<p>🔥 Gaming Tournaments</p>
-<p>🏆 Competitive Matches</p>
-<p>🎮 Easy APK Download</p>
-</div>
+<!-- TOURNAMENTS -->
+<section id="tournaments">
+ <div class="heading">
+  <h2>OUR <span>TOURNAMENTS</span></h2>
+  <p>Choose your battle and prove your skills.</p>
+ </div>
+
+ <div class="cards">
+
+  <div class="card">
+   <div class="icon">🎮</div>
+   <h3>SOLO TOURNAMENT</h3>
+   <p>Compete individually and fight for victory.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">⚔️</div>
+   <h3>DUO TOURNAMENT</h3>
+   <p>Play with your partner and compete together.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🏆</div>
+   <h3>SQUAD TOURNAMENT</h3>
+   <p>Build your team and dominate the battlefield.</p>
+  </div>
+
+ </div>
 </section>
+
+<!-- DOWNLOAD -->
+<section class="download" id="download">
+
+ <img class="app-logo"
+      src="1000083885-removebg-preview.png"
+      alt="KARAN ESPORTS App">
+
+ <h2>DOWNLOAD OUR APP</h2>
+
+ <p>
+  Get the official KARAN ESPORTS Android APK.<br>
+  Install the application and explore tournaments.
+ </p>
+
+ <div class="download-box">
+
+  <h3>🎮 KARAN ESPORTS</h3>
+
+  <p>Official Android App</p>
+
+  <div class="file-info">
+   <span>Version: 1.0.0</span>
+   <span>Size: 34.3 MB</span>
+   <span>Format: APK</span>
+  </div>
+
+  <a class="btn gold-btn"
+     style="display:block"
+     href="https://github.com/karanesports57-maker/Karan-esports2/releases/latest/download/Karan_Esports.9.apk">
+     ⬇ DOWNLOAD APK NOW
+  </a>
+
+  <p style="font-size:12px;margin-top:17px">
+   Download from the official GitHub release.
+  </p>
+
+ </div>
+
+</section>
+
+<!-- INSTALLATION -->
+<section>
+ <div class="heading">
+  <h2>HOW TO <span>INSTALL</span></h2>
+  <p>Follow these simple steps.</p>
+ </div>
+
+ <div class="steps">
+
+  <div class="step">
+   <div class="num">1</div>
+   <p><b>Download APK</b><br>
+   Click the Download APK button.</p>
+  </div>
+
+  <div class="step">
+   <div class="num">2</div>
+   <p><b>Open Downloaded File</b><br>
+   Open the APK from your phone's Downloads folder.</p>
+  </div>
+
+  <div class="step">
+   <div class="num">3</div>
+   <p><b>Allow Installation</b><br>
+   If Android asks, allow installation from your browser.</p>
+  </div>
+
+  <div class="step">
+   <div class="num">4</div>
+   <p><b>Install and Play</b><br>
+   Complete installation and open the app.</p>
+  </div>
+
+ </div>
+</section>
+
+<!-- FAQ -->
+<section>
+ <div class="heading">
+  <h2>FREQUENTLY ASKED <span>QUESTIONS</span></h2>
+ </div>
+
+ <div class="faq">
+
+  <details>
+   <summary>How can I download KARAN ESPORTS?</summary>
+   <p>Click the Download APK button on this website.</p>
+  </details>
+
+  <details>
+   <summary>Is this an Android application?</summary>
+   <p>Yes. The download is an Android APK file.</p>
+  </details>
+
+  <details>
+   <summary>How can I join tournaments?</summary>
+   <p>Install the app and explore available tournaments.</p>
+  </details>
+
+  <details>
+   <summary>Is the app available on Google Play?</summary>
+   <p>Our APK is distributed through our official website and GitHub Releases.</p>
+  </details>
+
+ </div>
+</section>
+
+<!-- SUPPORT -->
+<section class="support">
+ <h2>NEED HELP?</h2>
+
+ <p>
+  Contact KARAN ESPORTS support for assistance.<br>
+  WhatsApp Support: +91 9250674534
+ </p>
+
+ <div class="buttons">
+  <a class="btn"
+     href="https://wa.me/919250674534"
+     target="_blank"
+     rel="noopener">
+     CONTACT WHATSAPP
+  </a>
+ </div>
+</section>
+
+</main>
 
 <footer>
-<h3>KARAN ESPORTS</h3>
-<p>ZERO TO HERO</p>
-<p>Official Gaming Website © 2026</p>
+
+ <img src="1000083885-removebg-preview.png"
+      alt="KARAN ESPORTS Logo">
+
+ <h2>KARAN ESPORTS</h2>
+
+ <p>ZERO TO HERO</p>
+ <p>Official Android Tournament App</p>
+ <p>WhatsApp: +91 9250674534</p>
+
+ <p>
+  <a href="#home">Home</a> |
+  <a href="#about">About</a> |
+  <a href="#download">Download</a>
+ </p>
+
+ <p>© 2026 KARAN ESPORTS. All Rights Reserved.</p>
+
 </footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919250674534"
+   target="_blank"
+   rel="noopener">
+   WhatsApp Support
+</a>
+
 </body>
 </html>
-
